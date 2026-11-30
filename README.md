@@ -12,22 +12,20 @@ To create the solid model from given drawing and section the solid model
 
 ## PROCEDURE:
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+1. Launch Autodesk Fusion 360 and open a new design file.
+2. Select the required plane and start a new sketch.
+3. Draw the given 2D profile using line, circle, arc, and rectangle tools.
+4. Apply the necessary dimensions and constraints to the sketch.
+5. Modify the sketch using Trim, Mirror, and other editing tools.
+6. Check the dimensions using the Inspect tool.
+7. Click on Finish Sketch to complete the drawing.
+8. Use Extrude or Revolve commands to convert the 2D sketch into a 3D solid model.
+9. Select the Section Analysis tool to create a sectional view of the solid model.
+10. Adjust the section plane to obtain the required cut section and save the final model.
+ <img width="803" height="757" alt="image" src="https://github.com/user-attachments/assets/4214d7fc-619f-4386-b31d-27d08045d38f" />
+   <img width="872" height="701" alt="image" src="https://github.com/user-attachments/assets/e5eea5d0-df94-4084-aaa1-fa48aee6b100" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
-
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
 
 ## INPUT:
 
